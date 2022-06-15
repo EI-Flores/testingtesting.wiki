@@ -1,1 +1,7 @@
-_## Este es el Sidebar_
+_## Choice your language_
+
+* English version
+> * Install
+
+* Versión español
+> * Instalación
