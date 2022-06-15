@@ -2,7 +2,7 @@
 
 ## Welcome to the testingtesting wiki!
 
-For english version _click here_
+For english version [Clic here](https://github.com/EI-Flores/testingtesting/wiki/English-versi%C3%B3n)
 
 ## Bienvenido a testingtesting wiki :D
 
